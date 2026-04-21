@@ -1,0 +1,3 @@
+This folder will contain trained AI models.
+Example: CNN weights (e.g., track_crack_model.h5 or track_crack_model.pth) can be placed here in the future.
+After training, load the model in `utils/image_utils.py` and replace the simulated logic with normal model inferencing.
